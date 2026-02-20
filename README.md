@@ -89,7 +89,3 @@ python main.py
 - `list files`: List files in the current directory
 - `delete file [filename]`: Delete a file
 
-## Troubleshooting
-
-- **Microphone Error**: Ensure your microphone is connected and set as default. If errors persist, the assistant will switch to text mode.
-- **Import Errors**: If you see "ModuleNotFoundError", ensure you have installed all the required libraries using pip.
